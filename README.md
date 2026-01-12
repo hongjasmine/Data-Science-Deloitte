@@ -10,3 +10,4 @@ Designed and implemented a dynamic five-tier rewards program using clustering te
 Presented data insights and strategic recommendations to 20 Deloitte consultants, influencing business decisions and customer retention strategies
 
 ## Final Deliverable
+https://docs.google.com/presentation/d/1A36iDXrtG79IDAO9rLRaqKZemXfdUIy7aQ97j0YVl30/edit?usp=sharing
