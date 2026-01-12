@@ -1,6 +1,6 @@
 # Data-Science-Deloitte
 
-Deloitte Data Science Consultant Mentee| Python,Pandas,PLOTLY,Scikit-learn,ClUSTERING
+* Deloitte Data Science Consultant Mentee| Python,Pandas,PLOTLY,Scikit-learn,ClUSTERING
 April 2024 - June 2024 
 
 Analyzed customer transaction data to identify purchasing trends and high-value customer segments, uncovering insights to inform product and marketing strategies
